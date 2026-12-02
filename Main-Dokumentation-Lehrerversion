@@ -1,0 +1,1000 @@
+# Projektübersicht: FiSy Krankmeldeassistent (KMA)
+
+## 1. Projektziel, Rahmenbedingungen XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Teamorganisation
+
+### 1.1 Projekt- XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Produktname
+
+Der Name des Projekts lautet **FiSy Krankmeldeassistent (KMA)**. Bei dem Produkt handelt es sich um einen digitalen Assistenten, der Schülern XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Auszubildenden bei der morgendlichen Entscheidung helfen soll, ob sie trotz gesundheitlicher Beschwerden die Schule beziehungsweise Berufsschule besuchen können oder besser zu Hause bleiben sollten.
+
+Der Krankmeldeassistent soll eine einfache XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) verständliche Möglichkeit bieten, den eigenen Gesundheitszustand anhand verschiedener Fragen einzuschätzen. Dabei werden unterschiedliche Faktoren berücksichtigt, beispielsweise vorhandene Symptome, die Stärke der Beschwerden, die Dauer der Erkrankung XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) das persönliche Wohlbefinden.
+
+Das Produkt wird als webbasierte Anwendung entwickelt. Dadurch soll es möglichst unabhängig vom verwendeten Endgerät funktionieren. Nutzer sollen den Assistenten beispielsweise über ihren Computer, Laptop, ihr Tablet oder Smartphone aufrufen können.
+
+### 1.2 Ausgangssituation XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Problemstellung
+
+Viele Schüler XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Auszubildende kennen die Situation, morgens mit gesundheitlichen Beschwerden aufzuwachen XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) nicht genau zu wissen, wie sie damit umgehen sollen.
+
+Dabei entstehen häufig verschiedene Unsicherheiten:
+
+- Sind die vorhandenen Beschwerden stark genug, um zu Hause zu bleiben?
+- Kann ich mit meinen Symptomen trotzdem am Unterricht teilnehmen?
+- Bin ich möglicherweise ansteckend XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) gefährde andere Personen?
+- Sollte ich meine Eltern informieren oder direkt einen Arzt kontaktieren?
+- Ist es sinnvoll, trotz einer anstehenden Klassenarbeit oder Prüfung zu Hause zu bleiben?
+- Können sich meine Beschwerden im Laufe des Schultages verschlimmern?
+- Sollte ich zunächst abwarten oder lieber direkt medizinische Hilfe in Anspruch nehmen?
+
+Besonders schwierig ist diese Entscheidung, wenn mehrere Faktoren gleichzeitig eine Rolle spielen. Ein Schüler kann beispielsweise nur leichte Kopfschmerzen haben, sich ansonsten aber fit fühlen. Eine andere Person hat möglicherweise Fieber, starke Halsschmerzen XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) fühlt sich bereits beim Aufstehen sehr erschöpft.
+
+Zusätzlich kann schulischer oder beruflicher Druck die Entscheidung beeinflussen. Eine bevorstehende Klassenarbeit, eine wichtige Präsentation oder ein Prüfungstermin können dazu führen, dass Schüler trotz Krankheit versuchen, den Schultag durchzustehen.
+
+Das kann allerdings negative Folgen haben. Eine Erkrankung kann sich verschlimmern, die betroffene Person kann sich unnötig belasten oder andere Menschen anstecken.
+
+Der FiSy Krankmeldeassistent soll genau bei dieser Problematik ansetzen. Er soll den Nutzern helfen, ihre Situation strukturiert zu betrachten XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) anhand festgelegter Kriterien eine nachvollziehbare Handlungsempfehlung zu erhalten.
+
+### 1.3 Projektziel XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Produktnutzen
+
+Das Hauptziel des Projekts ist die Entwicklung einer Anwendung, mit der Schüler XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Auszubildende morgens innerhalb von höchstens drei Minuten eine erste Einschätzung ihrer gesundheitlichen Situation erhalten können.
+
+Die Anwendung soll dabei nicht einfach nur fragen, ob sich eine Person krank fühlt. Stattdessen werden mehrere Informationen miteinander kombiniert, um eine möglichst sinnvolle Empfehlung auszugeben.
+
+Der Nutzer soll nach Beantwortung der Fragen eine von vier möglichen Empfehlungen erhalten:
+
+1. Zur Schule gehen.
+2. Zu Hause bleiben.
+3. Beschwerden ärztlich abklären lassen.
+4. Sofort Hilfe holen.
+
+Jede Empfehlung soll mit einer kurzen Erklärung versehen werden. Dadurch soll der Nutzer nachvollziehen können, weshalb der Assistent zu dieser Einschätzung kommt.
+
+Ein besonderer Schwerpunkt liegt auf der einfachen Bedienung. Die Anwendung soll bewusst keine komplizierten medizinischen Fachbegriffe verwenden. Stattdessen werden kurze Fragen, verständliche Beschreibungen XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) vorgegebene Auswahlmöglichkeiten eingesetzt.
+
+Der Nutzer soll möglichst wenig schreiben müssen. Die meisten Angaben sollen durch Anklicken entsprechender Antwortmöglichkeiten erfolgen.
+
+Ein weiteres Ziel ist es, den Nutzern das Gefühl zu vermitteln, dass ihre Gesundheit wichtiger ist als schulische Leistungen oder Anwesenheitspflichten. Insbesondere bei stärkeren Beschwerden soll die Anwendung deutlich machen, dass eine Klassenarbeit oder ein wichtiger Schultag kein Grund ist, die eigene Gesundheit zu gefährden.
+
+### 1.4 Leitprinzipien XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Datenschutz
+
+Ein grundlegendes Leitprinzip des FiSy Krankmeldeassistenten lautet:
+
+**Gesundheit geht immer vor Schule, Ausbildung XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Klassenarbeiten.**
+
+Diese Aussage bildet die Grundlage für die gesamte Funktionsweise der Anwendung. Die Empfehlungen dürfen nicht dadurch beeinflusst werden, dass ein Nutzer an diesem Tag eine wichtige Prüfung schreiben muss oder ungern im Unterricht fehlen möchte.
+
+Die Anwendung soll ausschließlich eine unterstützende Einschätzung liefern. Sie ist ausdrücklich kein medizinisches Diagnosewerkzeug XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) kann weder einen Arztbesuch noch eine professionelle medizinische Untersuchung ersetzen.
+
+Um Missverständnisse zu vermeiden, muss an geeigneter Stelle deutlich darauf hingewiesen werden, dass die angezeigten Empfehlungen keine ärztliche Diagnose darstellen.
+
+Auch der Datenschutz spielt bei der Entwicklung eine wichtige Rolle, da die Anwendung mit Angaben zum Gesundheitszustand arbeitet.
+
+Folgende Datenschutzgrundsätze sollen umgesetzt werden:
+
+- Es ist keine Registrierung erforderlich.
+- Der Nutzer muss kein persönliches Benutzerkonto erstellen.
+- Es werden keine Namen oder persönlichen Kontaktdaten abgefragt.
+- Gesundheitsdaten werden nicht dauerhaft gespeichert.
+- Die Anwendung funktioniert vollständig offline.
+- Die eingegebenen Angaben werden ausschließlich für die aktuelle Einschätzung verwendet.
+- Nach dem Neuladen beziehungsweise erneuten Öffnen der Anwendung sollen die vorherigen Angaben nicht mehr vorhanden sein.
+- Es sollen keine externen Dienste benötigt werden, um eine Empfehlung zu berechnen.
+
+Durch diese Vorgehensweise soll verhindert werden, dass sensible Informationen unnötig verarbeitet oder gespeichert werden.
+
+Die Anwendung soll auch ohne Internetverbindung nutzbar sein. Das ist besonders wichtig, da der Nutzer den Assistenten möglicherweise direkt nach dem Aufstehen verwendet XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) nicht immer eine stabile Internetverbindung zur Verfügung hat.
+
+### 1.5 Zielgruppe XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Personas
+
+Die Hauptzielgruppe des Projekts besteht aus Schülern XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Auszubildenden.
+
+Um die unterschiedlichen Bedürfnisse der Nutzer besser berücksichtigen zu können, wurden zwei Beispielpersonen definiert.
+
+**Persona 1: Leon Bergmann**
+
+- Alter: 15 Jahre
+- Schulform: 10. Klasse
+- Situation: Schüler einer weiterführenden Schule
+- Wohnsituation: Lebt bei seinen Eltern
+- Technische Nutzung: Smartphone XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Computer
+- Herausforderung: Leon ist sich morgens häufig unsicher, ob seine Beschwerden ausreichen, um zu Hause zu bleiben.
+
+Leon benötigt eine möglichst einfache Anwendung, die ohne komplizierte Eingaben funktioniert. Da er noch minderjährig ist, sollte der Assistent bei bestimmten Beschwerden ausdrücklich empfehlen, seine Eltern einzubeziehen.
+
+Besonders wichtig ist für Leon, dass gefährliche Warnzeichen schnell erkannt werden. Sollte er beispielsweise starke Beschwerden haben, darf er nicht erst mehrere weitere Fragen beantworten müssen, bevor ihm ein Hinweis auf notwendige Hilfe angezeigt wird.
+
+**Persona 2: Selin Arslan**
+
+- Alter: 19 Jahre
+- Ausbildungsberuf: Kauffrau für Büromanagement
+- Situation: Auszubildende in einem Betrieb mit Berufsschulunterricht
+- Wohnsituation: Eigenständig beziehungsweise im familiären Umfeld
+- Technische Nutzung: Smartphone XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Laptop
+- Herausforderung: Selin möchte möglichst wenig Unterricht verpassen XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) hat gelegentlich ein schlechtes Gewissen, wenn sie krankheitsbedingt zu Hause bleibt.
+
+Selin benötigt eine nachvollziehbare Einschätzung, die nicht nur ihre Symptome, sondern auch ihr persönliches Wohlbefinden berücksichtigt.
+
+Besonders wichtig ist für sie eine kurze Begründung der Empfehlung. Wenn der Assistent beispielsweise empfiehlt, zu Hause zu bleiben, soll Selin verstehen können, weshalb dies sinnvoller ist, als trotz Beschwerden am Unterricht teilzunehmen.
+
+Zusätzlich benötigt sie praktische Hinweise für den Umgang mit einer Krankmeldung XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) anstehenden Klassenarbeiten oder Prüfungen.
+
+### 1.6 Teamorganisation XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Rollenverteilung
+
+Das Projekt wird von einem kleinen Team umgesetzt. Damit die Aufgaben sinnvoll verteilt werden können, wurden verschiedene Rollen XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Verantwortlichkeiten festgelegt.
+
+**Jay – Projektidee XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Nutzerperspektive**
+
+Jay ist für die grundlegende Projektidee XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) die Betrachtung aus Sicht der späteren Nutzer verantwortlich.
+
+Zu seinen Aufgaben gehören insbesondere:
+
+- Entwicklung XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Beschreibung der ursprünglichen Projektidee.
+- Betrachtung der Probleme, die Schüler XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Auszubildende morgens bei einer Krankheitsentscheidung haben.
+- Berücksichtigung der Bedürfnisse unterschiedlicher Nutzergruppen.
+- Einbringen von Verbesserungsvorschlägen für die Benutzerfreundlichkeit.
+- Überprüfung, ob die geplanten Funktionen einen tatsächlichen Nutzen bieten.
+- Unterstützung bei der Festlegung der grundlegenden Produktanforderungen.
+
+**Mika – User Stories XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Product Owner**
+
+Mika übernimmt die Aufgaben des Product Owners.
+
+Der Schwerpunkt liegt auf der Verwaltung XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Priorisierung der Anforderungen an das Produkt.
+
+Zu seinen Aufgaben gehören:
+
+- Erstellung XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Pflege der User Stories.
+- Beschreibung der Anforderungen aus Nutzersicht.
+- Priorisierung des Product Backlogs.
+- Festlegung, welche Funktionen zuerst umgesetzt werden sollen.
+- Überprüfung, ob die entwickelten Funktionen den gewünschten Nutzen erfüllen.
+- Abstimmung über Änderungen XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Erweiterungen der Anforderungen.
+
+**Fakoo – Zusammenarbeit XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Scrum Master**
+
+Fakoo übernimmt die Rolle des Scrum Masters.
+
+Dabei steht die Organisation der Zusammenarbeit innerhalb des Teams im Vordergrund.
+
+Zu seinen Aufgaben gehören:
+
+- Unterstützung bei der Organisation der Arbeitsabläufe.
+- Förderung der Zusammenarbeit innerhalb des Teams.
+- Unterstützung bei der Anwendung der Scrum-Grundgedanken.
+- Erkennen XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Ansprechen möglicher Hindernisse.
+- Unterstützung bei der Einhaltung gemeinsamer Vereinbarungen.
+- Förderung einer transparenten Aufgabenverteilung.
+
+**Andre – Task-Dokumentation XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Projektbeitrag**
+
+Andre unterstützt das Projekt durch die Dokumentation XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Bearbeitung einzelner Aufgaben.
+
+Zu seinen Aufgaben gehören:
+
+- Dokumentation der zugewiesenen Tasks.
+- Aktualisierung des Bearbeitungsstands.
+- Unterstützung bei der technischen Umsetzung.
+- Festhalten von Arbeitsergebnissen.
+- Rückmeldung über offene Probleme XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Schwierigkeiten.
+- Mitarbeit an den vereinbarten Projektaufgaben.
+
+Eine eigenständige Rolle für die Präsentation beziehungsweise vollständige Projektdokumentation wurde aufgrund der begrenzten Anzahl an Teammitgliedern nicht vorgesehen. Die entsprechenden Aufgaben werden daher innerhalb des bestehenden Teams verteilt.
+
+### 1.7 Arbeits- und Dokumentationsorte
+
+Für die Organisation XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Dokumentation des Projekts werden zwei zentrale Plattformen verwendet.
+
+**Azure DevOps**
+
+Das Projekt wird dort unter folgendem Namen geführt:
+
+IFS12C-FiSy-Krankmeldeassistent
+
+Azure DevOps dient hauptsächlich zur Verwaltung der Projektaufgaben XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Anforderungen.
+
+Dazu gehören:
+
+- Verwaltung des Product Backlogs.
+- Erstellung XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Bearbeitung von User Stories.
+- Zuweisung von Aufgaben an Teammitglieder.
+- Dokumentation des aktuellen Bearbeitungsstands.
+- Priorisierung einzelner Anforderungen.
+- Überprüfung der erledigten Aufgaben.
+- Nachverfolgung von Fehlern XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) offenen Problemen.
+
+Durch die zentrale Verwaltung können alle Teammitglieder nachvollziehen, welche Aufgaben noch offen sind XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) welche bereits bearbeitet wurden.
+
+**GitHub**
+
+Das Projekt wird zusätzlich unter folgendem Repository verwaltet:
+
+JayB3Fuerth/Fisi_Krankmeldeassistent
+
+GitHub dient hauptsächlich zur Verwaltung des Quellcodes.
+
+Hier können Änderungen am Programmcode nachvollzogen XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) gemeinsam bearbeitet werden. Außerdem können unterschiedliche Entwicklungsstände gespeichert werden.
+
+Durch die Nutzung von GitHub wird sichergestellt, dass die Teammitglieder auf einer gemeinsamen Codebasis arbeiten können.
+
+### 1.8 Stakeholder XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) deren Interessen
+
+Neben dem Entwicklungsteam gibt es weitere Personen XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Gruppen, die ein Interesse am Projekt haben oder dessen Umsetzung beeinflussen können.
+
+**Schüler und Auszubildende**
+
+Sie bilden die wichtigste Nutzergruppe. Ihr Hauptinteresse besteht darin, eine schnelle XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) verständliche Entscheidungshilfe zu erhalten.
+
+**Eltern**
+
+Eltern haben insbesondere bei minderjährigen Schülern ein hohes Interesse an der Sicherheit XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Gesundheit ihrer Kinder.
+
+Sie sollen bei entsprechenden Empfehlungen einbezogen werden. Besonders bei stärkeren Beschwerden oder möglichen Warnzeichen muss deutlich werden, dass die betroffene Person Unterstützung benötigt.
+
+**Entwicklungsteam**
+
+Das Entwicklungsteam hat ein hohes Interesse an der erfolgreichen Umsetzung des Produkts.
+
+Dabei spielen die technische Realisierbarkeit, eine klare Aufgabenverteilung XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) die Einhaltung der festgelegten Anforderungen eine wichtige Rolle.
+
+**Schulleitung**
+
+Die Schulleitung ist insbesondere dann relevant, wenn die Anwendung in einer Schule getestet oder offiziell empfohlen werden soll.
+
+Vor einem Praxiseinsatz müssen mögliche organisatorische XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) rechtliche Fragen geklärt werden.
+
+**Datenschutzbeauftragte**
+
+Da die Anwendung Angaben zum Gesundheitszustand verarbeitet, müssen die Datenschutzanforderungen vor einem Praxistest geprüft werden.
+
+Auch wenn keine dauerhafte Speicherung vorgesehen ist, muss überprüft werden, ob die tatsächliche technische Umsetzung den Datenschutzanforderungen entspricht.
+
+**Ärzte und medizinisches Fachpersonal**
+
+Medizinisches Fachpersonal soll insbesondere bei der Prüfung der medizinischen Warnzeichen XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) der dahinterliegenden Empfehlungslogik einbezogen werden.
+
+Die Entwickler können nicht eigenständig festlegen, welche Beschwerden medizinisch gefährlich sind. Deshalb muss die entsprechende Fragenliste vor einer praktischen Nutzung fachlich überprüft werden.
+
+### 1.9 Oberfläche und grundlegende Bedienung
+
+Der FiSy Krankmeldeassistent wird als webbasierte Applikation entwickelt.
+
+Die Bedienung erfolgt über eine Weboberfläche, die auf unterschiedlichen Endgeräten dargestellt werden kann.
+
+Die Anwendung soll übersichtlich gestaltet werden XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) den Nutzer Schritt für Schritt durch die Einschätzung führen.
+
+Der grundlegende Ablauf sieht folgendermaßen aus:
+
+1. Der Nutzer öffnet die Anwendung.
+2. Es erscheint eine kurze Begrüßung mit einem Hinweis auf den Zweck des Assistenten.
+3. Der Nutzer beantwortet Fragen zu möglichen Beschwerden.
+4. Anschließend werden weitere Angaben zur Stärke und Dauer der Symptome abgefragt.
+5. Der Nutzer bewertet seine persönliche Fitness.
+6. Bei Bedarf werden Informationen zum bevorstehenden Schultag abgefragt.
+7. Die Anwendung wertet die Antworten anhand festgelegter Regeln aus.
+8. Der Nutzer erhält eine Empfehlung mit einer verständlichen Begründung.
+
+Die Benutzeroberfläche soll bewusst einfach gehalten werden. Es sollen hauptsächlich Auswahlfelder, Schaltflächen XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) übersichtliche Informationsbereiche verwendet werden.
+
+Auf lange Texteingaben und unnötig komplizierte Formulare soll verzichtet werden.
+
+Ein besonders wichtiger Bestandteil ist die Möglichkeit, jederzeit auf erkannte Warnzeichen zu reagieren. Die Warnzeichenprüfung muss unabhängig von der normalen Bewertung funktionieren XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) bei entsprechenden Antworten sofort eine geeignete Hilfsinformation anzeigen.
+
+---
+
+## 2. Geprüfte Produkt-Features und 4-Stufen-Empfehlung
+
+### 2.1 Überblick über die Hauptfunktionen
+
+Der Krankmeldeassistent besteht aus mehreren zentralen Funktionen, die gemeinsam eine erste Einschätzung der gesundheitlichen Situation ermöglichen sollen.
+
+Die einzelnen Funktionen bauen teilweise aufeinander auf. Zuerst müssen mögliche Gefahren erkannt werden. Anschließend können die normalen Beschwerden bewertet XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) eine entsprechende Empfehlung erstellt werden.
+
+Die wichtigsten Produktfunktionen sind:
+
+1. Erkennung gesundheitlicher Warnzeichen.
+2. Individuelle Erfassung der Beschwerden.
+3. Bewertung des persönlichen Wohlbefindens.
+4. Ausgabe einer Empfehlung mit Begründung.
+5. Berücksichtigung des bevorstehenden Schultages.
+6. Alters- und rollenspezifische Handlungstipps.
+
+### 2.2 Feature 1: Gesundheitliche Warnzeichen erkennen und sofort Hilfe anzeigen
+
+Die Erkennung gesundheitlicher Warnzeichen ist die wichtigste Funktion des gesamten Projekts.
+
+Der Assistent soll bestimmte Beschwerden erkennen, bei denen eine normale Einschätzung nicht mehr ausreicht und möglicherweise sofortige Hilfe benötigt wird.
+
+Hierfür werden spezielle Fragen in den Ablauf integriert.
+
+Diese Fragen sollen beispielsweise feststellen, ob der Nutzer besonders starke oder möglicherweise gefährliche Beschwerden hat.
+
+Wird eine entsprechend kritische Antwort ausgewählt, muss die Anwendung unmittelbar reagieren.
+
+Dabei soll der Nutzer nicht erst den vollständigen Fragebogen ausfüllen müssen. Stattdessen wird die normale Befragung unterbrochen und ein deutlich sichtbarer Warnhinweis angezeigt.
+
+Je nach Situation können folgende Hinweise ausgegeben werden:
+
+- Sofort einen Erwachsenen informieren.
+- Bei akuter Lebensgefahr den Notruf 112 wählen.
+- Bei dringenden, aber nicht lebensbedrohlichen Beschwerden den ärztlichen Bereitschaftsdienst unter 116117 kontaktieren.
+- Nicht allein bleiben, wenn Unterstützung benötigt wird.
+- Bei Unsicherheit medizinische Hilfe hinzuziehen.
+
+Die Anwendung muss dabei deutlich zwischen einer technischen Empfehlung und einer ärztlichen Diagnose unterscheiden.
+
+Der KMA darf beispielsweise nicht behaupten, dass eine bestimmte Erkrankung vorliegt. Er darf lediglich darauf hinweisen, dass die angegebenen Beschwerden möglicherweise gefährlich sind und medizinisch abgeklärt werden müssen.
+
+Die Warnzeichenliste muss vor einer tatsächlichen Nutzung durch medizinisches Fachpersonal überprüft werden.
+
+**Beispielhafter Ablauf:**
+
+Ein Nutzer öffnet die Anwendung und gibt an, dass er unter starken Beschwerden leidet.
+
+Anschließend beantwortet er eine Warnzeichenfrage mit „Ja“.
+
+Der Assistent erkennt die kritische Antwort und zeigt sofort einen entsprechenden Hinweis an. Der Nutzer wird darüber informiert, welche nächsten Schritte sinnvoll sind und welche Kontaktmöglichkeiten zur Verfügung stehen.
+
+Damit wird verhindert, dass die eigentliche Empfehlung wichtiger erscheint als eine möglicherweise notwendige medizinische Versorgung.
+
+### 2.3 Feature 2: Individuelle Einschätzung durch einfache Symptomerfassung
+
+Nachdem keine sofortige Warnmeldung ausgelöst wurde, soll der Nutzer seine vorhandenen Beschwerden genauer angeben können.
+
+Dabei soll die Anwendung möglichst viele relevante Informationen erfassen, ohne den Nutzer mit unnötigen Fragen zu belasten.
+
+Die Eingabe erfolgt hauptsächlich über vorgegebene Auswahlmöglichkeiten.
+
+Mögliche Symptome sind beispielsweise:
+
+- Fieber.
+- Husten.
+- Halsschmerzen.
+- Kopfschmerzen.
+- Bauchschmerzen.
+- Übelkeit.
+- Schwindel.
+- Schnupfen.
+- Gliederschmerzen.
+- Müdigkeit.
+- Allgemeines Krankheitsgefühl.
+
+Zusätzlich sollen die Nutzer angeben können, wie stark die Beschwerden ausgeprägt sind.
+
+Hierfür können beispielsweise drei Auswahlmöglichkeiten verwendet werden:
+
+- Leicht.
+- Mittel.
+- Stark.
+
+Neben der Stärke spielt auch die Dauer der Beschwerden eine Rolle.
+
+Ein Symptom, das erst seit wenigen Stunden besteht, kann anders bewertet werden als eine Beschwerde, die bereits mehrere Tage anhält.
+
+Die Anwendung soll deshalb auch die Dauer berücksichtigen.
+
+Mögliche Auswahlmöglichkeiten wären:
+
+- Seit heute.
+- Seit 1–2 Tagen.
+- Seit 3–5 Tagen.
+- Seit mehr als 5 Tagen.
+
+Die konkreten Zeiträume XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) ihre Bedeutung für die Empfehlungslogik müssen noch festgelegt XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) fachlich geprüft werden.
+
+Die Eingabe soll möglichst schnell erfolgen. Deshalb wird auf Freitext verzichtet, soweit dieser für die eigentliche Einschätzung nicht erforderlich ist.
+
+### 2.4 Feature 3: Persönliche Fitness bewerten
+
+Nicht jeder Nutzer empfindet Beschwerden gleich stark.
+
+Zwei Personen können beispielsweise dieselben Symptome haben, sich aber unterschiedlich belastbar fühlen.
+
+Aus diesem Grund soll der KMA zusätzlich die persönliche Selbsteinschätzung berücksichtigen.
+
+Der Nutzer soll angeben können, wie fit er sich aktuell fühlt.
+
+Hierfür wird eine Skala von 1 bis 10 verwendet.
+
+Dabei bedeutet:
+
+- 1: Ich fühle mich extrem schlecht und bin kaum belastbar.
+- 2–3: Ich fühle mich sehr krank und habe große Schwierigkeiten, meinen Alltag zu bewältigen.
+- 4–5: Ich fühle mich angeschlagen und bin nur eingeschränkt belastbar.
+- 6–7: Ich fühle mich einigermaßen fit, habe aber noch Beschwerden.
+- 8–9: Ich fühle mich überwiegend gut und bin nur leicht eingeschränkt.
+- 10: Ich fühle mich vollständig fit.
+
+Die Fitnessbewertung soll nicht allein über die endgültige Empfehlung entscheiden.
+
+Sie dient als zusätzlicher Faktor, der zusammen mit den Symptomen XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) deren Stärke ausgewertet wird.
+
+Beispielsweise kann ein Nutzer leichte Halsschmerzen haben, sich aber ansonsten sehr fit fühlen. In einem solchen Fall kann eine andere Empfehlung sinnvoll sein als bei einer Person mit denselben Halsschmerzen, die sich zusätzlich extrem erschöpft fühlt.
+
+Die Selbsteinschätzung darf allerdings niemals dazu führen, dass gefährliche Warnzeichen ignoriert werden.
+
+### 2.5 Feature 4: Empfehlung mit Begründung ausgeben
+
+Nach Abschluss der Befragung wertet der Assistent die angegebenen Informationen aus.
+
+Hierfür werden festgelegte Entscheidungsregeln verwendet.
+
+Die Anwendung soll nicht einfach eine zufällige Empfehlung ausgeben, sondern die Antworten anhand einer nachvollziehbaren Logik miteinander vergleichen.
+
+Das Ergebnis wird in vier unterschiedlichen Stufen dargestellt.
+
+**Stufe 1: Zur Schule gehen**
+
+Diese Empfehlung kommt grundsätzlich bei leichten Beschwerden infrage, wenn keine relevanten Warnzeichen vorliegen und sich der Nutzer insgesamt fit fühlt.
+
+Mögliche Beispiele:
+
+- Leichter Schnupfen.
+- Geringfügige Beschwerden ohne deutliche Einschränkung.
+- Kein Fieber.
+- Gute persönliche Fitness.
+
+Der Assistent soll darauf hinweisen, dass der Nutzer seinen Zustand weiterhin beobachten sollte.
+
+Sollten sich die Beschwerden während des Tages verschlimmern, sollte die Situation erneut bewertet XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) gegebenenfalls Hilfe gesucht werden.
+
+**Stufe 2: Zu Hause bleiben**
+
+Diese Empfehlung soll ausgegeben werden, wenn die Beschwerden eine Teilnahme am Unterricht wahrscheinlich erschweren oder eine Belastung beziehungsweise Ansteckungsgefahr nicht ausgeschlossen werden kann.
+
+Mögliche Beispiele:
+
+- Fieber.
+- Deutliches Krankheitsgefühl.
+- Stärkere Erkältungsbeschwerden.
+- Erhebliche Müdigkeit.
+- Eingeschränkte Belastbarkeit.
+
+Die Anwendung soll erklären, dass Erholung und Gesundheit wichtiger sind als die Anwesenheit im Unterricht.
+
+Außerdem können Hinweise zur Krankmeldung angezeigt werden.
+
+**Stufe 3: Beschwerden abklären lassen**
+
+Diese Stufe ist für Situationen vorgesehen, in denen Beschwerden länger anhalten, unklar sind oder sich nicht eindeutig einordnen lassen.
+
+Beispiele können sein:
+
+- Beschwerden über mehrere Tage.
+- Wiederkehrende Symptome.
+- Anhaltende oder zunehmende Schmerzen.
+- Unklare Veränderungen des Gesundheitszustands.
+- Beschwerden, bei denen eine medizinische Einschätzung sinnvoll ist.
+
+Der Nutzer soll darauf hingewiesen werden, dass er seine Beschwerden ärztlich abklären lassen sollte.
+
+Die Anwendung stellt dabei keine Diagnose XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) gibt keine Garantie, dass die Situation ungefährlich ist.
+
+**Stufe 4: Sofort Hilfe holen**
+
+Die vierte Stufe besitzt die höchste Priorität.
+
+Sie wird ausgelöst, wenn bei der Warnzeichenprüfung entsprechende kritische Antworten festgestellt werden.
+
+In diesem Fall soll der Assistent sofort einen deutlich sichtbaren Hinweis anzeigen.
+
+Je nach Situation soll der Nutzer:
+
+- Einen Erwachsenen oder eine Vertrauensperson informieren.
+- Bei akuter Lebensgefahr 112 wählen.
+- Bei dringenden medizinischen Problemen ohne akute Lebensgefahr 116117 kontaktieren.
+- Nicht versuchen, trotz möglicher Gefahr den normalen Schulalltag fortzusetzen.
+
+Die genaue medizinische Einordnung XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) die dafür verwendeten Warnzeichen müssen vor der praktischen Verwendung fachlich überprüft werden.
+
+**Grundregel der Empfehlungslogik:**
+
+Wenn mehrere Empfehlungen infrage kommen, soll grundsätzlich die vorsichtigere Empfehlung verwendet werden.
+
+Die Sicherheit des Nutzers hat Vorrang vor einer möglichst hohen Anwesenheit in der Schule.
+
+### 2.6 Feature 5: Den bevorstehenden Schultag berücksichtigen
+
+Neben dem Gesundheitszustand soll der Assistent auch Informationen zum bevorstehenden Schultag berücksichtigen.
+
+Der Hintergrund ist, dass ein Schultag unterschiedlich belastend sein kann.
+
+Ein kurzer Unterrichtstag mit wenigen Stunden kann für eine leicht angeschlagene Person anders zu bewerten sein als ein langer Schultag mit mehreren Prüfungen oder zusätzlichen Verpflichtungen.
+
+Der Nutzer soll deshalb optional angeben können:
+
+- Wie viele Unterrichtsstunden heute anstehen.
+- Ob eine Klassenarbeit oder ein Test geschrieben wird.
+- Ob eine wichtige Präsentation geplant ist.
+- Ob besondere schulische oder berufliche Verpflichtungen bestehen.
+
+Diese Informationen sollen vor allem dazu dienen, zusätzliche Handlungstipps auszugeben.
+
+Beispielsweise kann die Anwendung einem Nutzer erklären, wie er mit einer anstehenden Klassenarbeit umgehen sollte, wenn er krankheitsbedingt zu Hause bleibt.
+
+Dabei muss klar sein, dass schulische Verpflichtungen keinen Einfluss auf die gesundheitliche Sicherheitsentscheidung haben dürfen.
+
+Ein wichtiger Test darf beispielsweise nicht dazu führen, dass der Assistent bei Fieber eine Empfehlung zum Schulbesuch ausgibt.
+
+Die Informationen zum Schultag dienen daher hauptsächlich der organisatorischen Unterstützung XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) nicht dazu, gesundheitliche Beschwerden herunterzustufen.
+
+### 2.7 Feature 6: Alters- und rollenspezifische Handlungstipps
+
+Die Anwendung soll berücksichtigen, dass Schüler und Auszubildende unterschiedliche organisatorische Verpflichtungen haben.
+
+Ein minderjähriger Schüler benötigt beispielsweise andere Hinweise als ein volljähriger Auszubildender.
+
+Deshalb sollen alters- und rollenspezifische Informationen angezeigt werden.
+
+**Für Nutzer unter 18 Jahren:**
+
+- Eltern oder Erziehungsberechtigte informieren.
+- Bei stärkeren Beschwerden nicht allein bleiben.
+- Bei Bedarf gemeinsam medizinische Hilfe kontaktieren.
+- Die schulischen Regeln zur Krankmeldung beachten.
+- Bei anhaltenden Beschwerden Unterstützung durch die Eltern suchen.
+
+**Für volljährige Schüler:**
+
+- Die Schule über das Fehlen informieren.
+- Die geltenden Regeln zur Krankmeldung beachten.
+- Bei anstehenden Prüfungen die zuständige Stelle kontaktieren.
+- Informationen über mögliche Nachschreibetermine einholen.
+
+**Für Auszubildende:**
+
+- Den Ausbildungsbetrieb rechtzeitig informieren.
+- Die Berufsschule entsprechend den geltenden Vorgaben benachrichtigen.
+- Vorgaben zur Vorlage einer Arbeitsunfähigkeitsbescheinigung beachten.
+- Bei anstehenden Klassenarbeiten oder Prüfungen die zuständige Stelle kontaktieren.
+- Einen möglichen Nachschreibetermin klären.
+
+Die Hinweise sollen den Nutzern helfen, neben der gesundheitlichen Entscheidung auch die notwendigen organisatorischen Schritte zu erledigen.
+
+---
+
+## 3. Product Backlog und Qualitätssicherung
+
+### 3.1 Bedeutung des Product Backlogs
+
+Das Product Backlog bildet die Grundlage für die Planung XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Umsetzung der Funktionen des FiSy Krankmeldeassistenten.
+
+Darin werden alle Anforderungen gesammelt, die für die Entwicklung des Produkts relevant sind.
+
+Die Anforderungen werden hauptsächlich in Form von User Stories beschrieben.
+
+Eine User Story stellt eine Funktion aus Sicht einer bestimmten Nutzergruppe dar. Sie beschreibt, wer eine Funktion benötigt, was diese Person erreichen möchte XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) weshalb die Funktion einen Nutzen bietet.
+
+Durch diese Vorgehensweise soll sichergestellt werden, dass die Entwicklung nicht ausschließlich aus technischer Sicht betrachtet wird.
+
+Stattdessen stehen die tatsächlichen Bedürfnisse der späteren Nutzer im Mittelpunkt.
+
+Die User Stories werden anschließend priorisiert. Besonders wichtige Funktionen sollen zuerst umgesetzt werden.
+
+Beim FiSy Krankmeldeassistenten hat insbesondere die Erkennung gesundheitlicher Warnzeichen eine hohe Priorität, da sie unmittelbar mit der Sicherheit der Nutzer zusammenhängt.
+
+### 3.2 User Story 1: Warnzeichen erkennen und sofort Hilfe anzeigen
+
+**Persona: Leon Bergmann**
+
+Als Schüler, der sich morgens sehr krank fühlt und allein zu Hause ist, möchte ich bei gefährlichen Beschwerden sofort sehen, ob ich jemanden anrufen soll, damit ich schnell die richtige Hilfe bekomme.
+
+**Hintergrund:**
+
+Diese User Story beschreibt die wichtigste Sicherheitsfunktion der Anwendung.
+
+Leon befindet sich möglicherweise in einer Situation, in der er nicht genau weiß, wie gefährlich seine Beschwerden sind.
+
+Da er allein zu Hause ist, muss die Anwendung besonders deutlich kommunizieren, wenn er Unterstützung benötigt.
+
+**Anforderungen:**
+
+- Der Assistent stellt gezielte Fragen zu möglichen Warnzeichen.
+- Die Antworten können einfach ausgewählt werden.
+- Eine kritische Antwort löst unmittelbar eine Warnmeldung aus.
+- Die Warnmeldung muss deutlich sichtbar sein.
+- Der Nutzer erhält einen konkreten Hinweis auf mögliche nächste Schritte.
+- Die normale Befragung darf die notwendige Hilfe nicht verzögern.
+- Der Assistent muss klarstellen, dass er keine ärztliche Diagnose stellt.
+
+**Beispiel für die Umsetzung:**
+
+Leon öffnet die Anwendung und beantwortet die Warnzeichenfragen.
+
+Bei einer Frage wählt er die Antwort „Ja“ aus.
+
+Der Assistent erkennt die kritische Antwort und zeigt sofort einen entsprechenden Hinweis an.
+
+Dadurch erhält Leon die Information, dass er möglicherweise sofort Hilfe benötigt und sich nicht allein auf die normale Empfehlung des Assistenten verlassen soll.
+
+**Besondere Bedeutung:**
+
+Die Warnzeichenprüfung muss zuverlässig funktionieren. Deshalb müssen alle entsprechenden Fragen XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) die dahinterliegenden Regeln vor der Verwendung von medizinischem Fachpersonal geprüft werden.
+
+### 3.3 User Story 2: Beschwerden kurz und einfach abfragen
+
+**Persona: Leon Bergmann**
+
+Als Schüler möchte ich meine Beschwerden einfach antippen können, statt viel zu tippen, damit ich im Zweifelsfall morgens schnell fertig bin.
+
+**Hintergrund:**
+
+Die Anwendung soll hauptsächlich morgens verwendet werden. Zu diesem Zeitpunkt haben viele Nutzer wenig Zeit und möchten nicht erst lange Texte lesen oder umfangreiche Formulare ausfüllen.
+
+Deshalb soll die Symptomerfassung möglichst einfach gestaltet werden.
+
+**Anforderungen:**
+
+- Symptome werden als vorgegebene Auswahlmöglichkeiten angezeigt.
+- Mehrere Symptome können gleichzeitig ausgewählt werden.
+- Für ausgewählte Symptome kann die Stärke angegeben werden.
+- Die Dauer der Beschwerden wird berücksichtigt.
+- Freitexteingaben sollen möglichst vermieden werden.
+- Die Bedienung soll auch auf einem Smartphone problemlos funktionieren.
+- Die Fragen sollen verständlich formuliert sein.
+
+**Beispiel für die Umsetzung:**
+
+Leon öffnet die Symptomauswahl und wählt Kopfschmerzen, Schnupfen und Halsschmerzen aus.
+
+Anschließend kann er für die jeweiligen Beschwerden angeben, ob diese leicht, mittel oder stark ausgeprägt sind.
+
+Danach gibt er an, seit wann er die Beschwerden hat.
+
+Durch diese Angaben erhält der Assistent eine bessere Grundlage für die spätere Einschätzung.
+
+### 3.4 User Story 3: Persönliche Fitness angeben
+
+**Persona: Selin Arslan**
+
+Als Azubi möchte ich angeben, wie fit ich mich fühle, damit auch meine eigene Einschätzung in die Empfehlung mit einfließt.
+
+**Hintergrund:**
+
+Die Symptome allein reichen nicht immer aus, um die persönliche Situation eines Nutzers vollständig zu erfassen.
+
+Selin kann beispielsweise leichte Erkältungssymptome haben, fühlt sich aber trotzdem sehr erschöpft.
+
+Eine andere Person könnte dieselben Symptome haben XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) sich weiterhin relativ fit fühlen.
+
+Deshalb soll die Anwendung die subjektive Einschätzung des Nutzers einbeziehen.
+
+**Anforderungen:**
+
+- Es wird eine Fitnessskala von 1 bis 10 verwendet.
+- Die Bedeutung der einzelnen Bereiche wird kurz erklärt.
+- Die Auswahl soll schnell und unkompliziert möglich sein.
+- Die Bewertung wird bei der späteren Empfehlung berücksichtigt.
+- Die Fitnessbewertung darf keine Warnzeichen überstimmen.
+
+**Beispiel für die Umsetzung:**
+
+Selin gibt an, dass sie sich aktuell nur 4 von 10 Punkten fit fühlt.
+
+Obwohl ihre Symptome möglicherweise nicht besonders stark sind, soll der Assistent diese zusätzliche Information bei der Einschätzung berücksichtigen.
+
+### 3.5 User Story 4: Empfehlung mit Begründung ausgeben
+
+**Persona: Selin Arslan**
+
+Als Azubi, die ungern fehlt, möchte ich zu meiner Empfehlung eine kurze Begründung bekommen, damit ich verstehe, warum Ausruhen gerade wichtiger ist, und kein schlechtes Gewissen haben muss.
+
+**Hintergrund:**
+
+Viele Schüler und Auszubildende möchten möglichst wenig Unterricht verpassen.
+
+Dadurch kann es passieren, dass sie trotz gesundheitlicher Beschwerden zur Schule gehen.
+
+Selin benötigt deshalb nicht nur eine Empfehlung, sondern auch eine verständliche Erklärung.
+
+**Anforderungen:**
+
+- Die Anwendung wertet alle relevanten Angaben aus.
+- Es wird eine der vier Empfehlungsstufen ausgegeben.
+- Die Empfehlung wird deutlich dargestellt.
+- Eine kurze Begründung erklärt das Ergebnis.
+- Die Begründung soll sich auf die tatsächlichen Angaben des Nutzers beziehen.
+- Schulische Verpflichtungen dürfen die Sicherheitsentscheidung nicht negativ beeinflussen.
+- Bei Unsicherheit wird die vorsichtigere Empfehlung ausgegeben.
+
+**Beispiel für die Umsetzung:**
+
+Selin gibt an, dass sie Fieber hat und sich sehr erschöpft fühlt.
+
+Der Assistent empfiehlt ihr, zu Hause zu bleiben.
+
+Als Begründung wird angezeigt, dass Fieber und eine deutliche Einschränkung des Wohlbefindens gegen eine normale Teilnahme am Unterricht sprechen können.
+
+Dadurch versteht Selin besser, weshalb es sinnvoll ist, sich auszuruhen.
+
+### 3.6 User Story 5: Anstehende Arbeit oder Prüfung angeben
+
+**Persona: Selin Arslan**
+
+Als Azubi möchte ich angeben können, dass heute eine Arbeit ansteht, damit ich einen Tipp bekomme, wie ich das Nachschreiben kläre.
+
+**Hintergrund:**
+
+Eine anstehende Prüfung kann die Entscheidung, ob man zu Hause bleibt, emotional erschweren.
+
+Selin möchte ungern eine Klassenarbeit verpassen, weil sie möglicherweise nicht genau weiß, wie sie anschließend mit der Situation umgehen soll.
+
+Der Assistent soll deshalb praktische Hinweise geben.
+
+**Anforderungen:**
+
+- Der Nutzer kann angeben, ob eine Arbeit oder ein Test ansteht.
+- Die Information wird für zusätzliche Handlungstipps verwendet.
+- Der Assistent kann empfehlen, die zuständige Lehrkraft zu kontaktieren.
+- Bei Auszubildenden können Hinweise zur Kommunikation mit dem Betrieb und der Berufsschule angezeigt werden.
+- Die schulische Verpflichtung darf die gesundheitliche Empfehlung nicht verändern.
+
+**Beispiel für die Umsetzung:**
+
+Selin gibt an, dass sie sich krank fühlt und heute eine wichtige Klassenarbeit schreiben würde.
+
+Der Assistent empfiehlt ihr, die gesundheitliche Situation ernst zu nehmen und zu Hause zu bleiben, sofern dies nach den angegebenen Beschwerden die passende Empfehlung ist.
+
+Zusätzlich erhält sie den Hinweis, sich bei der zuständigen Lehrkraft über die Regelungen zum Nachschreiben zu informieren.
+
+### 3.7 User Story 6: Handlungstipps für minderjährige Nutzer
+
+**Persona: Leon Bergmann**
+
+Als Schüler unter 18 Jahren möchte ich passende Hinweise erhalten, wenn ich krank bin, damit ich weiß, wann ich meine Eltern informieren und wie ich weiter vorgehen soll.
+
+**Hintergrund:**
+
+Minderjährige Nutzer benötigen bei gesundheitlichen Problemen häufig Unterstützung durch ihre Eltern oder Erziehungsberechtigten.
+
+Deshalb soll die Anwendung entsprechende Hinweise abhängig vom angegebenen Alter anzeigen.
+
+**Anforderungen:**
+
+- Das Alter beziehungsweise die Altersgruppe wird berücksichtigt.
+- Bei minderjährigen Nutzern wird auf die Einbeziehung der Eltern hingewiesen.
+- Bei stärkeren Beschwerden wird ausdrücklich empfohlen, Unterstützung zu holen.
+- Bei kritischen Warnzeichen wird sofort auf notwendige Hilfe hingewiesen.
+- Die Hinweise müssen verständlich und altersgerecht formuliert sein.
+
+**Beispiel für die Umsetzung:**
+
+Leon gibt an, dass er 15 Jahre alt ist und sich krank fühlt.
+
+Der Assistent empfiehlt ihm, seine Eltern über die Beschwerden zu informieren.
+
+Sollten zusätzliche Warnzeichen vorliegen, wird die normale Empfehlung durch einen entsprechenden Sicherheitshinweis ersetzt.
+
+### 3.8 Priorisiertes Product Backlog
+
+Die Anforderungen wurden anhand ihrer Bedeutung für das Gesamtprodukt priorisiert.
+
+Dabei wurde besonders darauf geachtet, dass sicherheitsrelevante Funktionen zuerst berücksichtigt werden.
+
+| Rang | User Story / Funktion                         | Priorität und Begründung                                                   |
+| ---- | --------------------------------------------- | -------------------------------------------------------------------------- |
+| 1    | US1 – Warnzeichen erkennen und Hilfe anzeigen | Höchste Priorität, da die Sicherheit der Nutzer an erster Stelle steht.    |
+| 2    | US2 – Symptome und Beschwerden auswählen      | Grundlegende Funktion für die Erfassung der gesundheitlichen Situation.    |
+| 3    | US4 – Empfehlung mit Begründung               | Zentrale Funktion des Produkts, die auf den erfassten Beschwerden aufbaut. |
+| 4    | US3 – Persönliche Fitness angeben             | Ergänzende Information für eine individuellere Einschätzung.               |
+| 5    | US6 – Tipps für Nutzer unter 18 Jahren        | Unterstützt minderjährige Nutzer beim richtigen Umgang mit Krankheit.      |
+| 6    | US5 – Arbeit oder Test angeben                | Ergänzende organisatorische Funktion für Schule und Ausbildung.            |
+
+Die Priorisierung bedeutet, dass die zuerst aufgeführten Funktionen möglichst früh umgesetzt und getestet werden sollen.
+
+Insbesondere die Warnzeichenprüfung darf nicht erst am Ende der Entwicklung berücksichtigt werden.
+
+### 3.9 INVEST-Kriterien und Überprüfung der User Stories
+
+Bei der Erstellung und Überarbeitung der User Stories wurden die INVEST-Kriterien berücksichtigt.
+
+Diese Kriterien helfen dabei, verständliche und sinnvoll umsetzbare Anforderungen zu formulieren.
+
+**I – Independent (Unabhängig)**
+
+Eine User Story sollte möglichst unabhängig von anderen User Stories bearbeitet werden können.
+
+Beim KMA ist dies beispielsweise bei der Warnzeichenprüfung relevant. Diese Funktion kann grundsätzlich separat entwickelt und getestet werden.
+
+Andere Funktionen, beispielsweise die Empfehlung mit Begründung, benötigen hingegen Informationen aus der Symptomerfassung.
+
+**N – Negotiable (Verhandelbar)**
+
+Eine User Story soll nicht jede technische Einzelheit bereits vollständig vorgeben.
+
+Die konkrete Umsetzung kann während der Entwicklung noch angepasst werden.
+
+Beispielsweise kann später entschieden werden, ob die Fitnessbewertung über einen Schieberegler oder über einzelne Auswahlfelder erfolgt.
+
+**V – Valuable (Wertvoll)**
+
+Jede User Story muss einen erkennbaren Nutzen für den späteren Nutzer besitzen.
+
+Die Symptomauswahl bietet beispielsweise den Vorteil, dass Nutzer ihre Beschwerden schnell und einfach angeben können.
+
+Die Warnzeichenprüfung besitzt einen besonders hohen Nutzen, da sie auf Situationen aufmerksam machen soll, in denen medizinische Hilfe erforderlich sein könnte.
+
+**E – Estimable (Schätzbar)**
+
+Die Anforderungen müssen ausreichend verständlich sein, damit das Team den Aufwand ihrer Umsetzung einschätzen kann.
+
+Dazu gehört, dass die einzelnen Funktionen möglichst klar beschrieben werden.
+
+Bei der Warnzeichenprüfung besteht beispielsweise noch Klärungsbedarf hinsichtlich der medizinisch geprüften Fragenliste.
+
+**S – Small (Klein)**
+
+Eine User Story sollte nicht zu umfangreich sein.
+
+Deshalb wurden größere Anforderungen in kleinere Teilbereiche aufgeteilt.
+
+Beispielsweise wurde die allgemeine Symptomerfassung auf die Auswahl von Beschwerden, deren Stärke XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) deren Dauer eingegrenzt.
+
+**T – Testable (Testbar)**
+
+Jede User Story muss anhand nachvollziehbarer Kriterien überprüft werden können.
+
+Bei der Fitnessbewertung kann beispielsweise getestet werden, ob die Anwendung Werte zwischen 1 und 10 korrekt entgegennimmt.
+
+Bei der Warnzeichenprüfung kann überprüft werden, ob eine entsprechend kritische Antwort sofort die vorgesehene Warnmeldung auslöst.
+
+### 3.10 Definition of Done (DoD)
+
+Die Definition of Done beschreibt die Bedingungen, die erfüllt sein müssen, bevor eine Aufgabe als vollständig abgeschlossen gilt.
+
+Sie sorgt dafür, dass alle Teammitglieder dieselben Qualitätsanforderungen verwenden.
+
+Für den FiSy Krankmeldeassistenten wurden sechs verbindliche Kriterien festgelegt.
+
+**1. Lauffähigkeit auf unterschiedlichen Endgeräten**
+
+Die Anwendung muss sowohl auf einem Laptop als auch auf einem Smartphone funktionieren.
+
+Die Benutzeroberfläche muss auf unterschiedlichen Bildschirmgrößen sinnvoll dargestellt werden.
+
+Es dürfen keine wichtigen Funktionen durch eine ungeeignete Darstellung unbenutzbar werden.
+
+**2. Akzeptanzkriterien und Sonderfälle getestet**
+
+Alle entwickelten Funktionen müssen anhand ihrer festgelegten Akzeptanzkriterien überprüft werden.
+
+Dabei sollen nicht nur normale Anwendungsfälle getestet werden.
+
+Auch Sonderfälle müssen berücksichtigt werden.
+
+Beispiele:
+
+- Es werden keine Symptome ausgewählt.
+- Mehrere Symptome werden gleichzeitig angegeben.
+- Ein Nutzer wählt besonders starke Beschwerden aus.
+- Der Nutzer gibt eine sehr niedrige Fitnessbewertung an.
+- Eine Warnzeichenfrage wird mit „Ja“ beantwortet.
+- Der Nutzer verändert seine Angaben während der Befragung.
+
+**3. Funktionsfähige Warnzeichenprüfung**
+
+Die Warnzeichenprüfung muss zuverlässig auf die vorgesehenen Antworten reagieren.
+
+Bei einer kritischen Antwort muss die entsprechende Warnmeldung unmittelbar angezeigt werden.
+
+Es darf nicht passieren, dass die normale Empfehlung eine notwendige Sicherheitsmeldung überdeckt.
+
+Die verwendeten Warnzeichen und Regeln müssen vor einem Praxiseinsatz medizinisch überprüft werden.
+
+**4. Vier-Augen-Prinzip in Azure DevOps**
+
+Änderungen und abgeschlossene Aufgaben sollen nach Möglichkeit durch eine zweite Person überprüft werden.
+
+Dadurch können Fehler frühzeitig erkannt XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) die Qualität der Arbeit verbessert werden.
+
+Insbesondere bei sicherheitsrelevanten Funktionen ist eine zusätzliche Kontrolle sinnvoll.
+
+**5. Keine dauerhafte Datenspeicherung**
+
+Die Anwendung darf die eingegebenen Gesundheitsdaten nicht dauerhaft speichern.
+
+Nach einem Neuladen der Seite sollen die vorherigen Angaben nicht mehr vorhanden sein.
+
+Die tatsächliche Umsetzung muss technisch überprüft werden. Dabei ist insbesondere darauf zu achten, dass keine unbeabsichtigte Speicherung über Browser-Speicher oder andere Mechanismen stattfindet.
+
+**6. Sichtbarer Hinweis zur Abgrenzung von medizinischen Diagnosen**
+
+Die Anwendung muss deutlich darauf hinweisen, dass sie keine ärztliche Diagnose erstellt.
+
+Der Nutzer muss verstehen, dass es sich lediglich um eine unterstützende Einschätzung handelt.
+
+Bei gesundheitlichen Problemen, Unsicherheiten oder möglichen Warnzeichen muss auf geeignete medizinische Anlaufstellen hingewiesen werden.
+
+### 3.11 Qualitätssicherung und Testverfahren
+
+Die Qualitätssicherung soll während der gesamten Entwicklung stattfinden und nicht erst am Ende des Projekts.
+
+Jede fertiggestellte Funktion muss überprüft werden, bevor sie als abgeschlossen gilt.
+
+Dabei werden unterschiedliche Testarten berücksichtigt.
+
+**Funktionstests**
+
+Hierbei wird überprüft, ob die einzelnen Funktionen wie vorgesehen arbeiten.
+
+Beispielsweise wird getestet, ob die Auswahl eines Symptoms korrekt übernommen wird und ob die Anwendung anschließend die nächste Frage anzeigt.
+
+**Bedienungstests**
+
+Bei diesen Tests wird untersucht, ob die Anwendung verständlich und einfach zu bedienen ist.
+
+Besonders wichtig ist, dass die Nutzer ohne lange Erklärung durch den Fragebogen kommen.
+
+**Gerätetests**
+
+Die Anwendung wird auf unterschiedlichen Geräten getestet.
+
+Dabei wird überprüft, ob die Darstellung auf einem Smartphone genauso sinnvoll funktioniert wie auf einem Laptop.
+
+**Sicherheitstests**
+
+Hier wird insbesondere die Warnzeichenprüfung untersucht.
+
+Es muss überprüft werden, ob kritische Antworten zuverlässig erkannt werden und ob die Anwendung die vorgesehenen Hinweise korrekt ausgibt.
+
+**Datenschutztests**
+
+Es wird überprüft, ob die Angaben tatsächlich nur während der aktuellen Nutzung verarbeitet und nicht dauerhaft gespeichert werden.
+
+**Zeittests**
+
+Da das Projektziel eine Bearbeitungsdauer von höchstens drei Minuten vorsieht, muss auch die benötigte Zeit überprüft werden.
+
+Hierfür können mehrere Testpersonen den Fragebogen unter realistischen Bedingungen durchlaufen.
+
+### 3.12 Beispielhafte Testfälle
+
+| Testfall | Eingabe / Situation                               | Erwartetes Ergebnis                                      |
+| -------- | ------------------------------------------------- | -------------------------------------------------------- |
+| T1       | Nutzer öffnet die Anwendung                       | Startseite wird korrekt angezeigt.                       |
+| T2       | Nutzer wählt mehrere Symptome aus                 | Alle ausgewählten Symptome werden übernommen.            |
+| T3       | Nutzer gibt eine niedrige Fitnessbewertung an     | Fitnesswert wird korrekt verarbeitet.                    |
+| T4       | Nutzer beantwortet eine Warnzeichenfrage kritisch | Sofortige Warnmeldung erscheint.                         |
+| T5       | Nutzer hat leichte Beschwerden und fühlt sich fit | Eine entsprechende Einschätzung wird ausgegeben.         |
+| T6       | Nutzer gibt stärkere Beschwerden an               | Eine vorsichtigere Empfehlung wird berücksichtigt.       |
+| T7       | Nutzer gibt länger anhaltende Beschwerden an      | Hinweis auf medizinische Abklärung wird berücksichtigt.  |
+| T8       | Nutzer gibt eine anstehende Klassenarbeit an      | Zusätzlicher organisatorischer Hinweis erscheint.        |
+| T9       | Nutzer ist unter 18 Jahre alt                     | Passende Hinweise zum Einbeziehen der Eltern erscheinen. |
+| T10      | Nutzer lädt die Seite neu                         | Vorherige Angaben sind nicht mehr vorhanden.             |
+| T11      | Anwendung wird auf einem Smartphone geöffnet      | Oberfläche bleibt vollständig bedienbar.                 |
+| T12      | Nutzer beantwortet alle Fragen                    | Eine verständliche Empfehlung wird ausgegeben.           |
+
+### 3.13 Zusammenfassung der Qualitätssicherung
+
+Die Qualitätssicherung hat beim FiSy Krankmeldeassistenten eine besonders hohe Bedeutung.
+
+Da die Anwendung Informationen zum Gesundheitszustand verarbeitet XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) daraus Handlungsempfehlungen ableitet, müssen die Funktionen zuverlässig XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) nachvollziehbar arbeiten.
+
+Dabei stehen drei Aspekte besonders im Mittelpunkt:
+
+- **Sicherheit:** Kritische Beschwerden müssen erkannt und entsprechend kommuniziert werden.
+- **Benutzerfreundlichkeit:** Die Anwendung muss schnell und ohne komplizierte Bedienung nutzbar sein.
+- **Datenschutz:** Gesundheitsbezogene Angaben dürfen nicht unnötig gespeichert oder weitergegeben werden.
+
+Erst wenn die festgelegten Anforderungen und die Definition of Done erfüllt sind, soll eine Funktion als abgeschlossen betrachtet werden.
+
+---
+
+## 4. Zusammenfassung und angestrebtes Projektergebnis
+
+Mit dem FiSy Krankmeldeassistenten soll eine einfache und leicht zugängliche Anwendung entstehen, die Schülern XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) Auszubildenden bei einer schwierigen morgendlichen Entscheidung hilft.
+
+Das Produkt soll nicht versuchen, medizinische Diagnosen zu erstellen oder professionelle medizinische Beratung zu ersetzen.
+
+Stattdessen soll es die Nutzer dabei unterstützen, ihre Beschwerden strukturiert zu erfassen XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) anhand verständlicher Kriterien eine erste Handlungsempfehlung zu erhalten.
+
+Besonders wichtig ist die Unterscheidung zwischen normalen Beschwerden und möglichen gesundheitlichen Warnzeichen.
+
+Während leichte Beschwerden eine normale Einschätzung ermöglichen können, müssen kritische Antworten unmittelbar zu einem Sicherheitshinweis führen.
+
+Durch die vier Empfehlungsstufen wird eine klare Orientierung geschaffen. Die zusätzlichen Funktionen für Schule, Ausbildung XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) unterschiedliche Altersgruppen sollen dafür sorgen, dass die Anwendung nicht nur gesundheitliche Aspekte betrachtet, sondern auch bei den organisatorischen Fragen des Alltags unterstützt.
+
+Die Umsetzung erfolgt innerhalb eines kleinen Entwicklungsteams mit klar verteilten Verantwortlichkeiten. Azure DevOps wird für die Verwaltung der Anforderungen und Aufgaben verwendet, während GitHub als zentrale Plattform für die gemeinsame Entwicklung des Quellcodes dient.
+
+Durch die Verwendung von User Stories, einem priorisierten Product Backlog, INVEST-Kriterien XXX (hier würde jetzt ein wort stehen welches unsere lehrer zittern lässt. Daher nutzen wir das Böse U wort nicht.) einer verbindlichen Definition of Done soll die Entwicklung strukturiert und nachvollziehbar erfolgen.
+
+Das angestrebte Endergebnis ist eine offline nutzbare Webanwendung, die ohne Benutzerkonto auskommt, keine Gesundheitsdaten dauerhaft speichert und innerhalb von höchstens drei Minuten eine verständliche erste Einschätzung ermöglicht.
+
+**Das wichtigste Ziel des gesamten Projekts bleibt dabei unverändert: Die Gesundheit des Nutzers steht immer über schulischen oder beruflichen Verpflichtungen.**
